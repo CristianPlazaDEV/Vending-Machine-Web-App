@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>Maquina Vending</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="scripts.js"></script>
+  </head>
+  <body>
+    <header class="header-wrapper">
+      <div class="logo-wrapper">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="60"
+          height="60"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="icon icon-tabler icons-tabler-outline icon-tabler-bubble-tea-2"
+        >
+          <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+          <path
+            d="M17.95 9l-1.478 8.69c-.25 1.463 -.374 2.195 -.936 2.631c-1.2 .931 -6.039 .88 -7.172 0c-.562 -.436 -.687 -1.168 -.936 -2.632l-1.478 -8.689"
+          />
+          <path d="M6 9l.514 -1.286a5.908 5.908 0 0 1 10.972 0l.514 1.286" />
+          <path d="M5 9h14" />
+          <path d="M12 9l4 -7" />
+          <path
+            d="M7 14c.593 .642 1.484 1.017 2.5 1c1.016 .017 1.907 -.358 2.5 -1s1.484 -1.017 2.5 -1c1.016 -.017 1.907 .358 2.5 1"
+          />
+        </svg>
+      </div>
+      <div class="title-site-wrapper">
+        <h1 class="title-content">RefrescoLandia</h1>
+      </div>
+    </header>
+    <main class="main-content-wrapper">
+      <aside class="side-bar-wrapper">
+        <div class="price-information"></div>
+        <div class="coins-information"></div>
+      </aside>
+      <article class="machine-content-wrapper">
+        <section class="product-select-wrapper">
+          <h2>Escoge tu bebida</h2>
+          <select id="product-selector">
+            <option value="" selected disabled>
+              -- Selecciona un producto --
+            </option>
+            <option value="180">Coca-cola 50cc</option>
+            <option value="320">Coca-cola 1L</option>
+            <option value="120">Nestea 50cc</option>
+            <option value="100">Agua 50cc</option>
+          </select>
+          <div class="buttons-wrapper">
+            <button id="reset-product">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="35"
+                height="35"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="icon icon-tabler icons-tabler-outline icon-tabler-restore"
+              >
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M3.06 13a9 9 0 1 0 .49 -4.087" />
+                <path d="M3 4.001v5h5" />
+                <path d="M12 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+              </svg>
+            </button>
+            <button id="confirm-selection">Confirmar</button>
+          </div>
+          <div id="print-selection">Tu selección aparecerá aquí.</div>
+        </section>
+        <section class="pay-product-wrapper">
+          <h2>Paga tu producto</h2>
+          <div id="coins-container">
+            <span class="moneda"
+              ><img
+                id="coin-2e"
+                class="moneda-grande"
+                src="images/monedas/2-euros.png"
+                alt="Moneda de 2 Euros"
+                data-valor="200"
+            /></span>
+            <span class="moneda"
+              ><img
+                id="coin-1e"
+                class="moneda-grande"
+                src="images/monedas/1-euro.png"
+                alt="Moneda de 1 Euro"
+                data-valor="100"
+            /></span>
+            <span class="moneda"
+              ><img
+                id="coin-050e"
+                class="moneda-pequena"
+                src="images/monedas/50-centimos-euro.png"
+                alt="Moneda de 50 centimos de Euro"
+                data-valor="50"
+            /></span>
+            <span class="moneda"
+              ><img
+                id="coin-020e"
+                class="moneda-pequena"
+                src="images/monedas/20-centimos-euro.png"
+                alt="Moneda de 20 centimos de Euro"
+                data-valor="20"
+            /></span>
+            <span class="moneda"
+              ><img
+                id="coin-010e"
+                class="moneda-pequena"
+                src="images/monedas/10-centimos-euro.png"
+                alt="Moneda de 10 centimos de Euro"
+                data-valor="10"
+            /></span>
+          </div>
+          <div id="coins-introduced"></div>
+          <button id="btn-pay-product">PAGAR</button>
+        </section>
+        <section class="message-wrapper">
+          <h2>Mensajes del Sistema</h2>
+          <div class="message-content"></div>
+        </section>
+      </article>
+    </main>
+    <footer></footer>
+  </body>
+</html>
